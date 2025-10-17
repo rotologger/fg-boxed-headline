@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fg/fg-boxed-headline",
+  "version": "1.0",
+  "title": "FG Boxed Headline",
+  "category": "widgets",
+  "icon": "block-default",
+  "description": "Display a headline with a colored background – color can be chosen individually",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string",
+      "default": "h3"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "bgColor": {
+      "type": "string",
+      "default": "#000000"
+    }
+  },
+  "textdomain": "fg-boxed-headline",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

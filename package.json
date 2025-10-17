@@ -1,0 +1,19 @@
+{
+  "name": "fg-boxed-headline",
+  "version": "1.0.0",
+  "description": "Display a headline with a colored background – color can be chosen individually",
+  "main": "index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "author": "Fabian Genthner",
+  "license": "ISC",
+  "devDependencies": {
+    "@wordpress/scripts": "^30.22.0"
+  },
+  "dependencies": {
+    "@wordpress/icons": "^10.30.0"
+  }
+}
